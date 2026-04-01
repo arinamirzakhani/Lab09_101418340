@@ -1,20 +1,22 @@
-import { NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
-import { App } from './app.component';
+import { AppComponent } from './app.component';
+import { StudentsComponent } from './students.component';
+import { StudentComponent } from './student/student.component';
 
 @NgModule({
   declarations: [
-    App
+    AppComponent,
+    StudentsComponent,
+    StudentComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule
   ],
-  providers: [
-    provideBrowserGlobalErrorListeners(),
-  ],
-  bootstrap: [App]
+  providers: [],
+  bootstrap: [AppComponent]
 })
 export class AppModule { }
